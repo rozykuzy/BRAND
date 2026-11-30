@@ -1,38 +1,38 @@
 {
- "date": "2026-11-29",
- "fresh": 4174,
+ "date": "2026-11-30",
+ "fresh": 3420,
  "brands": [
   [
-   "Undercover",
-   537
-  ],
-  [
-   "Saint Laurent",
-   400
-  ],
-  [
-   "Ann Demeulemeester",
-   328
-  ],
-  [
    "Yohji Yamamoto",
-   204
-  ],
-  [
-   "J.W Anderson",
-   173
+   477
   ],
   [
    "DRKSHDW",
-   162
+   170
   ],
   [
    "Sacai",
-   155
+   158
   ],
   [
-   "Nina Ricci",
-   140
+   "J.W Anderson",
+   154
+  ],
+  [
+   "Stella McCartney",
+   134
+  ],
+  [
+   "Saint Laurent",
+   130
+  ],
+  [
+   "Courrèges",
+   127
+  ],
+  [
+   "Undercover",
+   107
   ]
  ]
 }
