@@ -1,38 +1,38 @@
 {
- "date": "2026-12-02",
- "fresh": 4487,
+ "date": "2026-12-03",
+ "fresh": 2824,
  "brands": [
   [
-   "Balenciaga",
-   500
-  ],
-  [
-   "Saint Laurent",
-   336
-  ],
-  [
    "DRKSHDW",
-   273
-  ],
-  [
-   "Sacai",
-   210
-  ],
-  [
-   "Yohji Yamamoto",
-   172
-  ],
-  [
-   "J.W Anderson",
-   169
-  ],
-  [
-   "Rick Owens",
-   166
+   192
   ],
   [
    "Herno",
-   154
+   150
+  ],
+  [
+   "Sacai",
+   150
+  ],
+  [
+   "Saint Laurent",
+   140
+  ],
+  [
+   "Undercover",
+   133
+  ],
+  [
+   "Stella McCartney",
+   123
+  ],
+  [
+   "J.W Anderson",
+   113
+  ],
+  [
+   "Courrèges",
+   111
   ]
  ]
 }
