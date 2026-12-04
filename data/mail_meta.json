@@ -1,38 +1,38 @@
 {
- "date": "2026-12-03",
- "fresh": 2824,
+ "date": "2026-12-04",
+ "fresh": 2714,
  "brands": [
   [
-   "DRKSHDW",
-   192
-  ],
-  [
-   "Herno",
-   150
-  ],
-  [
    "Sacai",
-   150
-  ],
-  [
-   "Saint Laurent",
-   140
-  ],
-  [
-   "Undercover",
-   133
+   161
   ],
   [
    "Stella McCartney",
-   123
+   153
+  ],
+  [
+   "Yohji Yamamoto",
+   144
+  ],
+  [
+   "DRKSHDW",
+   131
   ],
   [
    "J.W Anderson",
-   113
+   122
   ],
   [
-   "Courrèges",
-   111
+   "Rick Owens",
+   112
+  ],
+  [
+   "Herno",
+   110
+  ],
+  [
+   "Saint Laurent",
+   107
   ]
  ]
 }
