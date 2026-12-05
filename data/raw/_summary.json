@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-04T03:42:18.348Z",
- "day": "2026-12-04",
+ "startedAt": "2026-12-05T11:18:57.240Z",
+ "day": "2026-12-05",
  "args": {
   "only": null,
   "brands": null,
@@ -25,13 +25,13 @@
    "refused": true,
    "error": "HTTP 429 from paypayfleamarket.yahoo.co.jp",
    "requests": 17,
-   "sec": 63
+   "sec": 64
   },
   "fruits": {
    "ok": true,
    "requests": 130,
-   "read": 2605,
-   "kept": 1950,
+   "read": 2607,
+   "kept": 1958,
    "complete": false,
    "pages": 129,
    "missing": 44,
@@ -47,8 +47,8 @@
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 11923,
-   "kept": 4944,
+   "read": 12041,
+   "kept": 4880,
    "complete": false,
    "searches": 203,
    "cut": 203,
@@ -58,32 +58,32 @@
   },
   "yahoo": {
    "ok": true,
-   "requests": 705,
-   "read": 10714,
-   "kept": 5970,
+   "requests": 707,
+   "read": 10645,
+   "kept": 5980,
    "complete": false,
    "searches": 203,
-   "cut": 143,
+   "cut": 144,
    "failed": 0,
-   "pages": 353,
-   "sec": 1763
+   "pages": 354,
+   "sec": 1768
   },
   "mercari": {
    "ok": true,
    "requests": 204,
-   "read": 14281,
-   "kept": 7053,
+   "read": 14314,
+   "kept": 7057,
    "complete": false,
    "searches": 203,
    "cut": 153,
    "pages": 203,
-   "sec": 2193
+   "sec": 2133
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 203,
-   "read": 5109,
-   "kept": 2328,
+   "read": 5100,
+   "kept": 2354,
    "complete": false,
    "searches": 203,
    "cut": 139,
@@ -94,20 +94,20 @@
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 324146,
-   "kept": 132139,
+   "read": 337179,
+   "kept": 130035,
    "complete": false,
-   "searches": 82,
+   "searches": 81,
    "cut": 1,
    "calls": 1500,
    "capped": true,
-   "unread": 9,
-   "sec": 3798
+   "unread": 10,
+   "sec": 3805
   }
  },
- "finishedAt": "2026-12-04T04:45:36.056Z",
+ "finishedAt": "2026-12-05T12:22:22.496Z",
  "hosts": {
-  "auctions.yahoo.co.jp": 908,
+  "auctions.yahoo.co.jp": 910,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,
