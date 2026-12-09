@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-05T11:18:57.240Z",
- "day": "2026-12-05",
+ "startedAt": "2026-12-09T15:42:47.346Z",
+ "day": "2026-12-10",
  "args": {
   "only": null,
   "brands": null,
@@ -30,8 +30,8 @@
   "fruits": {
    "ok": true,
    "requests": 130,
-   "read": 2607,
-   "kept": 1958,
+   "read": 2609,
+   "kept": 1973,
    "complete": false,
    "pages": 129,
    "missing": 44,
@@ -47,8 +47,8 @@
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 12041,
-   "kept": 4880,
+   "read": 11946,
+   "kept": 4812,
    "complete": false,
    "searches": 203,
    "cut": 203,
@@ -58,56 +58,56 @@
   },
   "yahoo": {
    "ok": true,
-   "requests": 707,
-   "read": 10645,
-   "kept": 5980,
+   "requests": 705,
+   "read": 10748,
+   "kept": 6035,
    "complete": false,
    "searches": 203,
-   "cut": 144,
+   "cut": 142,
    "failed": 0,
-   "pages": 354,
-   "sec": 1768
+   "pages": 353,
+   "sec": 1762
   },
   "mercari": {
    "ok": true,
    "requests": 204,
-   "read": 14314,
-   "kept": 7057,
+   "read": 14340,
+   "kept": 7060,
    "complete": false,
    "searches": 203,
-   "cut": 153,
+   "cut": 154,
    "pages": 203,
-   "sec": 2133
+   "sec": 2198
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 203,
-   "read": 5100,
-   "kept": 2354,
+   "read": 5146,
+   "kept": 2333,
    "complete": false,
    "searches": 203,
-   "cut": 139,
+   "cut": 140,
    "failed": 0,
    "pages": 203,
-   "sec": 508
+   "sec": 507
   },
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 337179,
-   "kept": 130035,
+   "read": 316422,
+   "kept": 124146,
    "complete": false,
-   "searches": 81,
+   "searches": 80,
    "cut": 1,
    "calls": 1500,
    "capped": true,
-   "unread": 10,
-   "sec": 3805
+   "unread": 11,
+   "sec": 3783
   }
  },
- "finishedAt": "2026-12-05T12:22:22.496Z",
+ "finishedAt": "2026-12-09T16:45:50.406Z",
  "hosts": {
-  "auctions.yahoo.co.jp": 910,
+  "auctions.yahoo.co.jp": 908,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,
