@@ -1,38 +1,38 @@
 {
- "date": "2026-12-10",
- "fresh": 10202,
+ "date": "2026-12-11",
+ "fresh": 3303,
  "brands": [
   [
+   "Diesel",
+   406
+  ],
+  [
+   "Herno",
+   157
+  ],
+  [
    "Comme des Garçons",
-   2799
-  ],
-  [
-   "Balenciaga",
-   400
-  ],
-  [
-   "DRKSHDW",
-   360
-  ],
-  [
-   "Balmain",
-   359
-  ],
-  [
-   "Ann Demeulemeester",
-   352
-  ],
-  [
-   "Undercover",
-   351
+   156
   ],
   [
    "Sacai",
-   302
+   139
   ],
   [
-   "Céline",
-   299
+   "Courrèges",
+   138
+  ],
+  [
+   "DRKSHDW",
+   134
+  ],
+  [
+   "Stella McCartney",
+   131
+  ],
+  [
+   "J.W Anderson",
+   129
   ]
  ]
 }
