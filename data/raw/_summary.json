@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-13T16:49:17.895Z",
- "day": "2026-12-14",
+ "startedAt": "2026-12-14T18:09:12.308Z",
+ "day": "2026-12-15",
  "args": {
   "only": null,
   "brands": null,
@@ -30,60 +30,60 @@
   "fruits": {
    "ok": true,
    "requests": 130,
-   "read": 2656,
-   "kept": 2028,
+   "read": 2655,
+   "kept": 2019,
    "complete": false,
    "pages": 129,
    "missing": 43,
    "failed": 0,
-   "sec": 326
+   "sec": 325
   },
   "fruits_check": {
    "ok": true,
    "requests": 200,
    "checked": 200,
-   "sec": 501
+   "sec": 502
   },
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 11918,
-   "kept": 5104,
+   "read": 11958,
+   "kept": 4906,
    "complete": false,
    "searches": 203,
    "cut": 203,
    "failed": 0,
    "pages": 406,
-   "sec": 1017
+   "sec": 1018
   },
   "yahoo": {
    "ok": true,
-   "requests": 699,
-   "read": 10466,
-   "kept": 5916,
+   "requests": 701,
+   "read": 10540,
+   "kept": 6006,
    "complete": false,
    "searches": 203,
    "cut": 138,
    "failed": 0,
-   "pages": 350,
-   "sec": 1746
+   "pages": 351,
+   "sec": 1753
   },
   "mercari": {
    "ok": true,
    "requests": 204,
    "read": 14534,
-   "kept": 7161,
+   "kept": 7145,
    "complete": false,
    "searches": 203,
    "cut": 155,
    "pages": 203,
-   "sec": 2137
+   "sec": 2152
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 203,
-   "read": 5152,
-   "kept": 2394,
+   "read": 5159,
+   "kept": 2340,
    "complete": false,
    "searches": 203,
    "cut": 143,
@@ -94,20 +94,20 @@
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 296428,
-   "kept": 119498,
+   "read": 259430,
+   "kept": 119314,
    "complete": false,
-   "searches": 80,
-   "cut": 2,
+   "searches": 83,
+   "cut": 1,
    "calls": 1500,
    "capped": true,
-   "unread": 11,
-   "sec": 3778
+   "unread": 8,
+   "sec": 3781
   }
  },
- "finishedAt": "2026-12-13T17:52:15.556Z",
+ "finishedAt": "2026-12-14T19:12:13.138Z",
  "hosts": {
-  "auctions.yahoo.co.jp": 902,
+  "auctions.yahoo.co.jp": 904,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,

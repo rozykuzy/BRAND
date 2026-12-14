@@ -1,38 +1,38 @@
 {
- "date": "2026-12-14",
- "fresh": 3689,
+ "date": "2026-12-15",
+ "fresh": 4285,
  "brands": [
   [
-   "Issey Miyake",
-   286
+   "Junya Watanabe",
+   720
+  ],
+  [
+   "Maison Margiela",
+   642
   ],
   [
    "Comme des Garçons",
-   241
+   244
+  ],
+  [
+   "Moncler",
+   168
   ],
   [
    "Sacai",
-   208
-  ],
-  [
-   "J.W Anderson",
-   164
-  ],
-  [
-   "Herno",
-   159
-  ],
-  [
-   "Stella McCartney",
-   159
-  ],
-  [
-   "Courrèges",
-   128
+   166
   ],
   [
    "Nina Ricci",
-   126
+   136
+  ],
+  [
+   "Maison Mihara Yasuhiro",
+   131
+  ],
+  [
+   "J.W Anderson",
+   125
   ]
  ]
 }
