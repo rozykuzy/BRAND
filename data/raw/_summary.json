@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-16T13:50:23.293Z",
- "day": "2026-12-16",
+ "startedAt": "2026-12-18T08:58:51.143Z",
+ "day": "2026-12-18",
  "args": {
   "only": null,
   "brands": null,
@@ -25,7 +25,7 @@
    "refused": true,
    "error": "HTTP 429 from paypayfleamarket.yahoo.co.jp",
    "requests": 17,
-   "sec": 64
+   "sec": 63
   },
   "fruits": {
    "ok": true,
@@ -42,37 +42,48 @@
    "ok": true,
    "requests": 200,
    "checked": 200,
-   "sec": 502
+   "sec": 500
   },
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 12115,
-   "kept": 5063,
+   "read": 12029,
+   "kept": 5071,
    "complete": false,
    "searches": 203,
    "cut": 203,
    "failed": 0,
    "pages": 406,
-   "sec": 1019
+   "sec": 1021
   },
   "yahoo": {
    "ok": true,
-   "requests": 711,
-   "read": 10686,
-   "kept": 5968,
+   "requests": 705,
+   "read": 10697,
+   "kept": 5994,
    "complete": false,
    "searches": 203,
-   "cut": 146,
+   "cut": 144,
    "failed": 0,
-   "pages": 356,
-   "sec": 1779
+   "pages": 353,
+   "sec": 1762
+  },
+  "mercari": {
+   "ok": true,
+   "requests": 204,
+   "read": 14428,
+   "kept": 7054,
+   "complete": false,
+   "searches": 203,
+   "cut": 154,
+   "pages": 203,
+   "sec": 2145
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 203,
-   "read": 5168,
-   "kept": 2351,
+   "read": 5159,
+   "kept": 2348,
    "complete": false,
    "searches": 203,
    "cut": 143,
@@ -80,34 +91,23 @@
    "pages": 203,
    "sec": 507
   },
-  "mercari": {
-   "ok": true,
-   "requests": 204,
-   "read": 14498,
-   "kept": 7102,
-   "complete": false,
-   "searches": 203,
-   "cut": 155,
-   "pages": 203,
-   "sec": 2307
-  },
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 294034,
-   "kept": 128853,
+   "read": 330305,
+   "kept": 133082,
    "complete": false,
    "searches": 85,
    "cut": 1,
    "calls": 1500,
    "capped": true,
    "unread": 6,
-   "sec": 3799
+   "sec": 3776
   }
  },
- "finishedAt": "2026-12-16T14:53:42.356Z",
+ "finishedAt": "2026-12-18T10:01:46.722Z",
  "hosts": {
-  "auctions.yahoo.co.jp": 914,
+  "auctions.yahoo.co.jp": 908,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,

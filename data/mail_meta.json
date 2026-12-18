@@ -1,38 +1,38 @@
 {
- "date": "2026-12-16",
- "fresh": 7852,
+ "date": "2026-12-18",
+ "fresh": 5872,
  "brands": [
   [
-   "Saint Laurent",
-   1394
-  ],
-  [
-   "Rick Owens",
-   721
-  ],
-  [
-   "DRKSHDW",
-   449
-  ],
-  [
    "Comme des Garçons",
-   378
+   467
   ],
   [
-   "Herno",
-   323
+   "J.W Anderson",
+   306
   ],
   [
    "Sacai",
-   293
+   256
   ],
   [
-   "Maison Mihara Yasuhiro",
-   283
+   "DRKSHDW",
+   249
   ],
   [
    "Stella McCartney",
-   279
+   245
+  ],
+  [
+   "Herno",
+   232
+  ],
+  [
+   "Saint Laurent",
+   222
+  ],
+  [
+   "Undercover",
+   219
   ]
  ]
 }
