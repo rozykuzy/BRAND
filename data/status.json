@@ -1,6 +1,6 @@
 {
- "day": "2026-12-20",
- "issue": 55,
+ "day": "2026-12-21",
+ "issue": 56,
  "rates": {
   "USD": 1345,
   "GBP": 1721,
@@ -37,20 +37,20 @@
   "from": "ECB"
  },
  "stats": {
-  "added": 3194,
-  "back": 396,
-  "changed": 5130,
-  "drops": 4485,
-  "rises": 645,
+  "added": 3439,
+  "back": 604,
+  "changed": 3944,
+  "drops": 3528,
+  "rises": 416,
   "recur": 0,
-  "vanished": 2483,
-  "ended": 722,
+  "vanished": 7213,
+  "ended": 1241,
   "held": [],
-  "notOurs": 205691,
-  "hidden": 72,
+  "notOurs": 203080,
+  "hidden": 67,
   "flood": []
  },
- "soldAdded": 209,
+ "soldAdded": 340,
  "sources": {
   "ebay": {
    "ok": false,
@@ -68,13 +68,13 @@
    "refused": true,
    "error": "HTTP 429 from paypayfleamarket.yahoo.co.jp",
    "requests": 17,
-   "sec": 62
+   "sec": 64
   },
   "fruits": {
    "ok": true,
    "requests": 130,
    "read": 2654,
-   "kept": 2021,
+   "kept": 2027,
    "complete": false,
    "pages": 129,
    "missing": 43,
@@ -85,71 +85,71 @@
    "ok": true,
    "requests": 200,
    "checked": 200,
-   "sec": 501
+   "sec": 502
   },
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 11917,
-   "kept": 5094,
+   "read": 11909,
+   "kept": 5296,
    "complete": false,
    "searches": 203,
    "cut": 203,
    "failed": 0,
    "pages": 406,
-   "sec": 1020
+   "sec": 1018
   },
   "yahoo": {
    "ok": true,
-   "requests": 703,
-   "read": 10573,
-   "kept": 5997,
+   "requests": 745,
+   "read": 11987,
+   "kept": 5965,
    "complete": false,
    "searches": 203,
-   "cut": 143,
+   "cut": 163,
    "failed": 0,
-   "pages": 352,
-   "sec": 1758
+   "pages": 373,
+   "sec": 1863
   },
   "mercari": {
    "ok": true,
    "requests": 204,
-   "read": 14334,
-   "kept": 7056,
+   "read": 14354,
+   "kept": 7037,
    "complete": false,
    "searches": 203,
    "cut": 154,
    "pages": 203,
-   "sec": 2082
+   "sec": 2171
   },
   "yahoo_sold": {
    "ok": true,
-   "requests": 203,
-   "read": 5213,
-   "kept": 2401,
+   "requests": 405,
+   "read": 5208,
+   "kept": 2394,
    "complete": false,
    "searches": 203,
    "cut": 144,
    "failed": 0,
    "pages": 203,
-   "sec": 508
+   "sec": 1012
   },
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 318896,
-   "kept": 130171,
+   "read": 313959,
+   "kept": 129157,
    "complete": false,
-   "searches": 85,
+   "searches": 84,
    "cut": 1,
    "calls": 1500,
    "capped": true,
-   "unread": 6,
-   "sec": 3790
+   "unread": 7,
+   "sec": 3792
   }
  },
  "hosts": {
-  "auctions.yahoo.co.jp": 906,
+  "auctions.yahoo.co.jp": 1150,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,
@@ -158,10 +158,10 @@
   "mnrwefss2q-dsn.algolia.net": 1501
  },
  "counts": {
-  "entries": 387397,
-  "sold": 12539,
+  "entries": 390836,
+  "sold": 12879,
   "brands": 121,
-  "cards": 271295,
-  "fresh": 3181
+  "cards": 268120,
+  "fresh": 3431
  }
 }
