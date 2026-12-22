@@ -1,6 +1,6 @@
 {
- "startedAt": "2026-12-21T09:53:03.086Z",
- "day": "2026-12-21",
+ "startedAt": "2026-12-22T09:41:12.471Z",
+ "day": "2026-12-22",
  "args": {
   "only": null,
   "brands": null,
@@ -18,20 +18,20 @@
    "refused": true,
    "error": "www.2ndstreet.jp: robots.txt answered HTTP 403 — not reading the site",
    "requests": 1,
-   "sec": 1
+   "sec": 2
   },
   "yfm": {
    "ok": false,
    "refused": true,
    "error": "HTTP 429 from paypayfleamarket.yahoo.co.jp",
    "requests": 17,
-   "sec": 64
+   "sec": 63
   },
   "fruits": {
    "ok": true,
    "requests": 130,
    "read": 2654,
-   "kept": 2027,
+   "kept": 2024,
    "complete": false,
    "pages": 129,
    "missing": 43,
@@ -47,43 +47,43 @@
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 11909,
-   "kept": 5296,
+   "read": 11855,
+   "kept": 5216,
    "complete": false,
    "searches": 203,
    "cut": 203,
    "failed": 0,
    "pages": 406,
-   "sec": 1018
+   "sec": 1019
   },
   "yahoo": {
    "ok": true,
    "requests": 745,
-   "read": 11987,
-   "kept": 5965,
+   "read": 12008,
+   "kept": 6008,
    "complete": false,
    "searches": 203,
    "cut": 163,
    "failed": 0,
    "pages": 373,
-   "sec": 1863
+   "sec": 1864
   },
   "mercari": {
    "ok": true,
    "requests": 204,
-   "read": 14354,
-   "kept": 7037,
+   "read": 14350,
+   "kept": 7005,
    "complete": false,
    "searches": 203,
-   "cut": 154,
+   "cut": 155,
    "pages": 203,
-   "sec": 2171
+   "sec": 2262
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 405,
-   "read": 5208,
-   "kept": 2394,
+   "read": 5226,
+   "kept": 2405,
    "complete": false,
    "searches": 203,
    "cut": 144,
@@ -94,18 +94,18 @@
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 313959,
-   "kept": 129157,
+   "read": 318159,
+   "kept": 136023,
    "complete": false,
    "searches": 84,
    "cut": 1,
    "calls": 1500,
    "capped": true,
    "unread": 7,
-   "sec": 3792
+   "sec": 3807
   }
  },
- "finishedAt": "2026-12-21T10:56:14.910Z",
+ "finishedAt": "2026-12-22T10:44:39.640Z",
  "hosts": {
   "auctions.yahoo.co.jp": 1150,
   "jp.mercari.com": 1,
