@@ -144,7 +144,13 @@ async function readOne(s, ask, budget, seen) {
 export async function collectGrailed(brands, log = () => {}, { ask = search, cap = CAP, day = today() } = {}) {
   const plan = planGrailed(brands, day);
   const budget = { left: cap, calls: 0, hit: false };
-  const hits = new Map();            // id → { h, gb: Set(brand slugs whose search found it) }
+  // id → { it: the compact listing (hitOf), gb: Set(brand slugs whose search found it) }, or null
+  // for a hit that is not a listing (sold, deleted, no price). A search answer holds up to
+  // 1,000 full Algolia hits and the cap allows 1,500 searches: keeping those raw hits in this
+  // Map reached node's 4 GB heap on 2026-12-24 and 2026-12-25. Each hit is now turned into
+  // the small listing as it arrives and the raw hit is dropped with the answer it came in.
+  const hits = new Map();
+  let cards = 0;                     // distinct hit ids seen (listings or not), for the log
   const state = new Map();           // slug → 'complete' | 'cut' | 'unread'
   for (const s of plan) {
     if (budget.left <= 0) {
@@ -154,19 +160,30 @@ export async function collectGrailed(brands, log = () => {}, { ask = search, cap
       continue;
     }
     const ok = await readOne(s, ask, budget, (h) => {
-      const k = String(h.id); const cur = hits.get(k) || hits.set(k, { h, gb: new Set() }).get(k); cur.gb.add(s.slug); });
+      const k = String(h.id); let cur = hits.get(k);
+      if (cur === undefined) {
+        cards++;
+        const it = hitOf(h);
+        cur = it ? { it, gb: new Set() } : null;
+        hits.set(k, cur);
+      }
+      if (cur) cur.gb.add(s.slug);
+    });
     const prev = state.get(s.slug);
     state.set(s.slug, !ok ? 'cut' : prev === 'cut' || prev === 'unread' ? prev : 'complete');
   }
   const items = [];
-  for (const { h, gb } of hits.values()) {
-    const it = hitOf(h); if (!it) continue;
-    items.push({ ...it, gb: [...gb], qs: [...gb].map((s) => 'g:' + s) });
+  for (const cur of hits.values()) {
+    if (!cur) continue;
+    const gb = [...cur.gb];
+    cur.it.gb = gb; cur.it.qs = gb.map((s) => 'g:' + s);
+    items.push(cur.it);
   }
+  hits.clear();                      // the Map's entries are no longer needed; the listings are in items
   const done = {}; for (const [slug, st] of state) if (st !== 'unread') done['g:' + slug] = st === 'complete';
   const unread = [...state].filter(([, st]) => st === 'unread').map(([s]) => s);
   const cut = [...state].filter(([, st]) => st === 'cut').map(([s]) => s);
-  log('grailed: ' + items.length + ' listings from ' + hits.size + ' hits (' + budget.calls + ' searches)' +
+  log('grailed: ' + items.length + ' listings from ' + cards + ' hits (' + budget.calls + ' searches)' +
       (budget.hit ? ' — cap of ' + cap + ' reached; not read today: ' + (unread.join(', ') || '—') + '; cut short: ' + (cut.join(', ') || '—') : ''));
-  return { items, cards: hits.size, calls: budget.calls, capped: budget.hit, done, unread, cut, planned: plan.length };
+  return { items, cards, calls: budget.calls, capped: budget.hit, done, unread, cut, planned: plan.length };
 }
