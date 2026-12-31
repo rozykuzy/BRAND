@@ -1,56 +1,56 @@
 {
- "day": "2026-12-30",
- "issue": 60,
+ "day": "2026-12-31",
+ "issue": 61,
  "rates": {
-  "USD": 1331,
-  "GBP": 1702,
-  "EUR": 1419,
-  "JPY": 818,
+  "USD": 1333,
+  "GBP": 1693,
+  "EUR": 1413,
+  "JPY": 820,
   "more": {
-   "AUD": 866.28,
-   "BRL": 234.36,
-   "CAD": 925.53,
-   "CHF": 1535.81,
-   "CNY": 199.51,
-   "CZK": 57.83,
-   "DKK": 189.87,
-   "HKD": 169.85,
+   "AUD": 863.16,
+   "BRL": 235.09,
+   "CAD": 923.35,
+   "CHF": 1534.2,
+   "CNY": 200.15,
+   "CZK": 57.7,
+   "DKK": 189.01,
+   "HKD": 170.04,
    "HUF": 3.89,
    "IDR": 0.07,
-   "ILS": 401.04,
+   "ILS": 401.3,
    "INR": 14.23,
-   "ISK": 10.47,
+   "ISK": 10.45,
    "MXN": 66.91,
-   "MYR": 320.05,
-   "NOK": 133.36,
-   "NZD": 714.42,
-   "PHP": 20.72,
-   "PLN": 320.05,
-   "RON": 265.33,
-   "SEK": 126.3,
-   "SGD": 1023.8,
-   "THB": 39.18,
-   "TRY": 25.76,
-   "ZAR": 74.44
+   "MYR": 319.95,
+   "NOK": 133.02,
+   "NZD": 713.31,
+   "PHP": 20.73,
+   "PLN": 318.28,
+   "RON": 264.13,
+   "SEK": 125.8,
+   "SGD": 1023.91,
+   "THB": 39.21,
+   "TRY": 25.79,
+   "ZAR": 74.33
   },
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "from": "ECB"
  },
  "stats": {
-  "added": 7800,
-  "back": 668,
-  "changed": 15769,
-  "drops": 11003,
-  "rises": 4766,
+  "added": 2532,
+  "back": 596,
+  "changed": 4390,
+  "drops": 2985,
+  "rises": 1405,
   "recur": 0,
-  "vanished": 6307,
-  "ended": 1596,
+  "vanished": 4544,
+  "ended": 501,
   "held": [],
-  "notOurs": 208705,
-  "hidden": 51,
+  "notOurs": 210639,
+  "hidden": 50,
   "flood": []
  },
- "soldAdded": 397,
+ "soldAdded": 147,
  "sources": {
   "ebay": {
    "ok": false,
@@ -61,20 +61,20 @@
    "refused": true,
    "error": "www.2ndstreet.jp: robots.txt answered HTTP 403 — not reading the site",
    "requests": 1,
-   "sec": 1
+   "sec": 0
   },
   "yfm": {
    "ok": false,
    "refused": true,
    "error": "HTTP 429 from paypayfleamarket.yahoo.co.jp",
    "requests": 17,
-   "sec": 63
+   "sec": 62
   },
   "fruits": {
    "ok": true,
    "requests": 130,
-   "read": 2666,
-   "kept": 2020,
+   "read": 2668,
+   "kept": 2032,
    "complete": false,
    "pages": 129,
    "missing": 43,
@@ -85,71 +85,71 @@
    "ok": true,
    "requests": 200,
    "checked": 200,
-   "sec": 502
+   "sec": 501
   },
   "rakuma": {
    "ok": true,
    "requests": 407,
-   "read": 11779,
-   "kept": 5144,
+   "read": 11807,
+   "kept": 5180,
    "complete": false,
    "searches": 203,
    "cut": 203,
    "failed": 0,
    "pages": 406,
-   "sec": 1019
+   "sec": 1018
   },
   "yahoo": {
    "ok": true,
-   "requests": 747,
-   "read": 12272,
-   "kept": 5982,
+   "requests": 753,
+   "read": 12275,
+   "kept": 5997,
    "complete": false,
    "searches": 203,
-   "cut": 164,
+   "cut": 168,
    "failed": 0,
-   "pages": 374,
-   "sec": 1869
+   "pages": 377,
+   "sec": 1883
   },
   "mercari": {
    "ok": true,
    "requests": 204,
-   "read": 14283,
-   "kept": 7048,
+   "read": 14277,
+   "kept": 7033,
    "complete": false,
    "searches": 203,
    "cut": 155,
    "pages": 203,
-   "sec": 2196
+   "sec": 2034
   },
   "yahoo_sold": {
    "ok": true,
    "requests": 405,
-   "read": 5208,
-   "kept": 2384,
+   "read": 5234,
+   "kept": 2395,
    "complete": false,
    "searches": 203,
    "cut": 143,
    "failed": 0,
    "pages": 203,
-   "sec": 1013
+   "sec": 1012
   },
   "grailed": {
    "ok": true,
    "requests": 1501,
-   "read": 319447,
-   "kept": 129307,
+   "read": 321519,
+   "kept": 129420,
    "complete": false,
-   "searches": 83,
+   "searches": 82,
    "cut": 1,
    "calls": 1500,
    "capped": true,
-   "unread": 8,
-   "sec": 3791
+   "unread": 9,
+   "sec": 3784
   }
  },
  "hosts": {
-  "auctions.yahoo.co.jp": 1152,
+  "auctions.yahoo.co.jp": 1158,
   "jp.mercari.com": 1,
   "fril.jp": 407,
   "paypayfleamarket.yahoo.co.jp": 17,
@@ -158,10 +158,10 @@
   "mnrwefss2q-dsn.algolia.net": 1501
  },
  "counts": {
-  "entries": 412070,
-  "sold": 14040,
+  "entries": 414602,
+  "sold": 14187,
   "brands": 121,
-  "cards": 278649,
-  "fresh": 7761
+  "cards": 277226,
+  "fresh": 2526
  }
 }
